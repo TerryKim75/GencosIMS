@@ -1,0 +1,211 @@
+.sidebar {
+  display: flex;
+  flex-shrink: 0;
+  height: 100%;
+  border-right: 1px solid var(--border);
+}
+
+/* Team rail */
+.rail {
+  width: 60px;
+  background: var(--bg);
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px 0;
+  gap: 8px;
+  overflow-y: auto;
+}
+
+.teamBtn {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: var(--surface2);
+  color: var(--text-muted);
+  font-size: 15px;
+  font-weight: 700;
+  transition: background .15s, border-radius .15s, color .15s;
+  flex-shrink: 0;
+}
+
+.teamBtn:hover { background: var(--accent); color: #fff; border-radius: 14px; }
+
+.teamActive {
+  background: var(--accent) !important;
+  color: #fff !important;
+  border-radius: 14px !important;
+}
+
+.addTeamBtn, .joinTeamBtn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--surface2);
+  color: var(--text-muted);
+  font-size: 20px;
+  transition: background .15s, color .15s;
+  flex-shrink: 0;
+}
+
+.addTeamBtn:hover, .joinTeamBtn:hover { background: var(--success); color: #fff; }
+
+/* Channel panel */
+.panel {
+  width: 210px;
+  background: var(--surface);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.teamHeader {
+  padding: 16px 14px 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+.teamName {
+  font-weight: 700;
+  font-size: 15px;
+}
+
+/* Nav */
+.navSection {
+  display: flex;
+  flex-direction: column;
+  padding: 8px 8px 4px;
+  border-bottom: 1px solid var(--border);
+  gap: 2px;
+}
+
+.navBtn {
+  text-align: left;
+  padding: 7px 10px;
+  border-radius: 7px;
+  color: var(--text-muted);
+  font-size: 13px;
+  font-weight: 500;
+  transition: background .15s, color .15s;
+}
+
+.navBtn:hover { background: var(--surface2); color: var(--text); }
+
+.navActive { background: var(--surface2) !important; color: var(--text) !important; }
+
+/* Channels */
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px 4px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+  color: var(--text-muted);
+}
+
+.addBtn {
+  background: none;
+  color: var(--text-muted);
+  font-size: 18px;
+  line-height: 1;
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.addBtn:hover { background: var(--surface2); color: var(--text); }
+
+.channelForm { padding: 4px 8px; }
+
+.channelInput {
+  width: 100%;
+  background: var(--surface2);
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  padding: 6px 10px;
+  color: var(--text);
+  font-size: 13px;
+}
+
+.channels {
+  flex: 1;
+  overflow-y: auto;
+  padding: 4px 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.channelBtn {
+  text-align: left;
+  padding: 6px 10px;
+  border-radius: 7px;
+  color: var(--text-muted);
+  font-size: 13px;
+  transition: background .15s, color .15s;
+}
+
+.channelBtn:hover { background: var(--surface2); color: var(--text); }
+.channelActive { background: var(--surface2) !important; color: var(--text) !important; }
+
+.noTeam {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  font-size: 13px;
+  padding: 24px;
+  text-align: center;
+}
+
+/* User area */
+.userArea {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 14px;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.userInfo { flex: 1; min-width: 0; }
+
+.username {
+  font-weight: 600;
+  font-size: 13px;
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.logoutBtn {
+  background: none;
+  color: var(--text-muted);
+  font-size: 16px;
+  padding: 4px;
+  border-radius: 6px;
+  transition: color .15s, background .15s;
+}
+
+.logoutBtn:hover { background: var(--danger); color: #fff; }
